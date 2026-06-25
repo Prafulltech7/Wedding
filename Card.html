@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Luxury Wedding Invitation Website">
+    <meta name="keywords" content="Wedding Invitation, HTML, CSS, JavaScript">
+    <meta name="author" content="Prafull">
+    <title>Husband ❤️ Wife | Wedding Invitation</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght=300;400;500;600;700&family=Poppins:wght=300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+    
+    <!-- Connected to Card.css verbatim -->
+    <link rel="stylesheet" href="Card.css">
+</head>
+
+<body>
+
+<div id="loader">
+    <div class="loader-content">
+        <div class="loader-ring"></div>
+        <h1>H<span>❤</span>W</h1>
+        <p>Loading Your Invitation...</p>
+    </div>
+</div>
+
+<div class="flowers">
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+</div>
+
+<div class="cursor"></div>
+<div class="cursor-blur"></div>
+
+<header id="header">
+    <div class="container">
+        <nav>
+            <a href="#home" class="logo">H<span>❤</span>W</a>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#couple">Couple</a></li>
+                <li><a href="#story">Story</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#venue">Venue</a></li>
+                <li><a href="#rsvp">RSVP</a></li>
+            </ul>
+            <div class="nav-right">
+                <button id="music-toggle"><i class="ri-music-2-line"></i></button>
+                <button id="theme-toggle"><i class="ri-moon-line"></i></button>
+                <div id="menu-btn"><i class="ri-menu-3-line"></i></div>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <h3>Together With Our Families</h3>
+        <h1>Husband <span>&</span> Wife</h1>
+        <h2>Are Getting Married</h2>
+        <p>We request the honour of your presence as we celebrate the beginning of our forever.</p>
+        <div class="hero-date">
+            <div><span>31</span> October</div>
+            <div class="divider"></div>
+            <div><span>2028</span> Saturday</div>
+        </div>
+        <div class="hero-buttons">
+            <a href="#countdown" class="btn-primary">Save Our Date</a>
+            <a href="#story" class="btn-secondary">Our Story</a>
+        </div>
+    </div>
+    <div class="scroll-indicator">
+        <span></span>
+        <p>Scroll</p>
+    </div>
+</section>
+
+<div class="social-bar">
+    <a href="#"><i class="ri-instagram-line"></i></a>
+    <a href="#"><i class="ri-facebook-circle-line"></i></a>
+    <a href="#"><i class="ri-whatsapp-line"></i></a>
+</div>
+
+<section id="countdown" class="countdown">
+    <div class="container">
+        <div class="section-heading">
+            <span class="sub-title">Save The Date</span>
+            <h2>Countdown To Our Forever</h2>
+            <p>Every second brings us closer to the most beautiful day of our lives.</p>
+        </div>
+        <div class="countdown-wrapper">
+            <div class="time-box"><h1 id="days">000</h1><span>Days</span></div>
+            <div class="time-box"><h1 id="hours">00</h1><span>Hours</span></div>
+            <div class="time-box"><h1 id="minutes">00</h1><span>Minutes</span></div>
+            <div class="time-box"><h1 id="seconds">00</h1><span>Seconds</span></div>
+        </div>
+    </div>
+</section>
+
+<section class="love-quote">
+    <div class="container">
+        <i class="ri-double-quotes-l"></i>
+        <h2>Love is not about finding the perfect person, but seeing an imperfect person perfectly.</h2>
+        <span>— Anonymous</span>
+    </div>
+</section>
+
+<section id="couple" class="couple">
+    <div class="container">
+        <div class="section-heading">
+            <span class="sub-title">Meet The Couple</span>
+            <h2>Two Hearts, One Soul</h2>
+        </div>
+        <div class="couple-wrapper">
+            <article class="person-card">
+                <div class="person-image">
+                   <img src="https://media.istockphoto.com/id/1180616266/photo/portrait-of-young-man-in-yellow-t-shirt-at-backyard.jpg?s=612x612&w=0&k=20&c=Ky8sOPItZUWuY704m3HoLbvzEFhecKBxsPCP71FCHw8=" alt="Handsome young man with a well-groomed beard and mustache">
+                </div>
+                <div class="person-content">
+                    <span>The Groom</span>
+                    <h2>Husband</h2>
+                    <p>Passionate developer, dreamer, explorer, and someone who believes that every beautiful journey begins with love.</p>
+                    <div class="person-social">
+                        <a href="#"><i class="ri-instagram-line"></i></a>
+                        <a href="#"><i class="ri-facebook-circle-line"></i></a>
+                        <a href="#"><i class="ri-twitter-x-line"></i></a>
+                    </div>
+                </div>
+            </article>
+
+            <div class="love-icon">❤</div>
+
+            <article class="person-card reverse">
+                <div class="person-image">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=600&auto=format&fit=crop" alt="Bride">
+                </div>
+                <div class="person-content">
+                    <span>The Bride</span>
+                    <h2>Wife</h2>
+                    <p>Graceful, kind-hearted, and full of warmth, she turns every ordinary day into a beautiful memory.</p>
+                    <div class="person-social">
+                        <a href="#"><i class="ri-instagram-line"></i></a>
+                        <a href="#"><i class="ri-facebook-circle-line"></i></a>
+                        <a href="#"><i class="ri-twitter-x-line"></i></a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="love-message">
+    <div class="container">
+        <div class="message-card">
+            <div class="message-icon"><i class="ri-heart-3-fill"></i></div>
+            <h2>Every Love Story Is Beautiful, But Ours Is My Favorite.</h2>
+            <p>Our journey began with a smile, grew with friendship, strengthened through trust, and today, we invite you to witness the next chapter of our forever.</p>
+        </div>
+    </div>
+</section>
+
+<section id="story" class="story">
+    <div class="container">
+        <div class="section-heading">
+            <span class="sub-title">Our Journey</span>
+            <h2>The Story Of Us</h2>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <span>2023</span>
+                    <h3>First Meeting</h3>
+                    <p>Two strangers met by chance, never knowing life was about to change forever.</p>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="timeline-content">
+                    <span>2024</span>
+                    <h3>First Conversation</h3>
+                    <p>Every conversation brought us closer, turning strangers into best friends.</p>
+                </div>
+            </div>
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <span>2025</span>
+                    <h3>Love Began</h3>
+                    <p>Somewhere between hello and goodbye, we found forever.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="events" class="events">
+    <div class="container">
+        <div class="section-heading">
+            <span class="sub-title">Wedding Celebration</span>
+            <h2>Our Wedding Events</h2>
+            <p>Join us as we celebrate every beautiful tradition with our loved ones.</p>
+        </div>
+        <div class="event-grid">
+            <article class="event-card">
+                <div class="event-icon">💛</div>
+                <h3>Haldi Ceremony</h3>
+                <span class="event-date">28 October 2028</span>
+                <p class="event-time">10:00 AM</p>
+                <p>Family Residence, Haldwani</p>
+            </article>
+            <article class="event-card">
+                <div class="event-icon">🌿</div>
+                <h3>Mehendi</h3>
+                <span class="event-date">29 October 2028</span>
+                <p class="event-time">4:00 PM</p>
+                <p>Green Garden Lawn</p>
+            </article>
+            <article class="event-card">
+                <div class="event-icon">🎶</div>
+                <h3>Sangeet Night</h3>
+                <span class="event-date">30 October 2028</span>
+                <p class="event-time">7:00 PM</p>
+                <p>Royal Banquet Hall</p>
+            </article>
+            <article class="event-card featured">
+                <div class="event-icon">💍</div>
+                <h3>Wedding Ceremony</h3>
+                <span class="event-date">31 October 2028</span>
+                <p class="event-time">8:00 PM</p>
+                <p>Grand Palace, Haldwani</p>
+            </article>
+            <article class="event-card">
+                <div class="event-icon">🎉</div>
+                <h3>Reception</h3>
+                <span class="event-date">1 November 2028</span>
+                <p class="event-time">7:30 PM</p>
+                <p>Celebration Hall</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section id="gallery" class="gallery">
+    <div class="container">
+        <div class="section-heading">
+            <span class="sub-title">Beautiful Memories</span>
+            <h2>Our Gallery</h2>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=500&auto=format&fit=crop" alt="Gallery Image">
+                <div class="gallery-overlay"><i class="ri-search-eye-line"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=500&auto=format&fit=crop" alt="Gallery Image">
+                <div class="gallery-overlay"><i class="ri-search-eye-line"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?q=80&w=500&auto=format&fit=crop" alt="Gallery Image">
+                <div class="gallery-overlay"><i class="ri-search-eye-line"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=500&auto=format&fit=crop" alt="Gallery Image">
+                <div class="gallery-overlay"><i class="ri-search-eye-line"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=500&auto=format&fit=crop" alt="Gallery Image">
+                <div class="gallery-overlay"><i class="ri-search-eye-line"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=500&auto=format&fit=crop" alt="Gallery Image">
+                <div class="gallery-overlay"><i class="ri-search-eye-line"></i></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="family">
+    <div class="container">
+        <div class="section-heading">
+            <span class="sub-title">Our Families</span>
+            <h2>With Their Blessings</h2>
+        </div>
+        <div class="family-grid">
+            <article class="family-card">
+    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=400&auto=format&fit=crop" alt="Father">
+    <h3>Father</h3>
+    <span>With Love & Blessings</span>
+</article>
+            <article class="family-card">
+                <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?q=80&w=400&auto=format&fit=crop" alt="Mother">
+                <h3>Mother</h3>
+                <span>With Love & Blessings</span>
+            </article>
+            <article class="family-card">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop" alt="Brother">
+                <h3>Brother</h3>
+                <span>With Love & Blessings</span>
+            </article>
+            <article class="family-card">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=400&auto=format&fit=crop" alt="Sister">
+                <h3>Sister</h3>
+                <span>With Love & Blessings</span>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section id="venue" class="venue">
+    <div class="container">
+        <div class="section-heading">
+            <span class="sub-title">Wedding Location</span>
+            <h2>Join Us At</h2>
+            <p>We would be delighted to celebrate our special day with you.</p>
+        </div>
+        <div class="venue-wrapper">
+            <div class="venue-info">
+                <h3>Grand Palace Wedding Resort</h3>
+                <p>Near City Center, Haldwani, Uttarakhand, India</p>
+                <div class="venue-details">
+                    <div class="detail"><i class="ri-calendar-event-line"></i><span>31 October 2028</span></div>
+                    <div class="detail"><i class="ri-time-line"></i><span>8:00 PM</span></div>
+                    <div class="detail"><i class="ri-map-pin-line"></i><span>Grand Palace Resort</span></div>
+                </div>
+                <a href="https://maps.google.com" target="_blank" class="btn-primary">Open In Google Maps</a>
+            </div>
+            <div class="venue-map">
+                <!-- Fallback live map layer pointer centered broadly to Haldwani area context -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d55639.46747228807!2d79.49257613768822!3d29.20914902341258!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39a09adff9ee53f3%3A0x7ca12fa12e6bf54d!2sHaldwani%2C%20Uttarakhand!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin" loading="lazy" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="rsvp" class="rsvp">
+    <div class="container">
+        <div class="section-heading">
+            <span class="sub-title">Save Your Seat</span>
+            <h2>RSVP</h2>
+        </div>
+        <form id="rsvpForm">
+            <div class="input-group"><input type="text" placeholder="Full Name" required></div>
+            <div class="input-group"><input type="email" placeholder="Email Address" required></div>
+            <div class="input-group"><input type="tel" placeholder="Phone Number" required></div>
+            <div class="input-group">
+                <select required>
+                    <option value="">Number of Guests</option>
+                    <option>1 Guest</option>
+                    <option>2 Guests</option>
+                    <option>3 Guests</option>
+                    <option>4 Guests</option>
+                </select>
+            </div>
+            <div class="input-group"><textarea rows="5" placeholder="Write your wishes..."></textarea></div>
+            <button class="btn-primary" type="submit">Confirm Attendance</button>
+        </form>
+    </div>
+</section>
+
+<section class="guest-book">
+    <div class="container">
+        <div class="section-heading">
+            <span class="sub-title">Blessings</span>
+            <h2>Guest Wishes</h2>
+        </div>
+        <div class="wish-grid">
+            <article class="wish-card"><i class="ri-heart-fill"></i><p>Wishing you endless happiness, laughter, and a lifetime of togetherness.</p><h4>— Family</h4></article>
+            <article class="wish-card"><i class="ri-heart-fill"></i><p>Congratulations on beginning this wonderful new journey.</p><h4>— Friends</h4></article>
+            <article class="wish-card"><i class="ri-heart-fill"></i><p>May your love continue to grow stronger every single day.</p><h4>— Loved Ones</h4></article>
+        </div>
+    </div>
+</section>
+
+<!-- Standard non-copyright music string asset pointer -->
+<audio id="bgMusic" loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<button id="topBtn"><i class="ri-arrow-up-line"></i></button>
+
+<footer>
+    <div class="container">
+        <h2>Husband ❤️ Wife</h2>
+        <p>Thank you for celebrating the beginning of our forever.</p>
+        <div class="footer-social">
+            <a href="#"><i class="ri-instagram-line"></i></a>
+            <a href="#"><i class="ri-facebook-circle-line"></i></a>
+            <a href="#"><i class="ri-youtube-line"></i></a>
+            <a href="#"><i class="ri-whatsapp-line"></i></a>
+        </div>
+        <p class="copyright">
+            It's a Sample Website<br>
+            Designed by Prafull Kumar Chauhan<br>
+        </p>
+    </div>
+</footer>
+
+<!-- Connected to Card.js verbatim -->
+<script src="Card.js"></script>
+</body>
+</html>
